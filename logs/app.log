@@ -1,0 +1,23 @@
+2026-03-01 04:23:21 | INFO     | app.main | 🛑  Shutting down — stopping stream engine.
+2026-03-01 04:23:21 | INFO     | app.services.stream_engine | Stream stop requested.
+2026-03-01 04:23:29 | ERROR    | asyncio | Task exception was never retrieved
+future: <Task finished name='Task-592' coro=<StreamEngine._pipe_stderr() done, defined at /app/app/services/stream_engine.py:233> exception=ValueError('Separator is not found, and chunk exceed the limit')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/asyncio/streams.py", line 568, in readline
+    line = await self.readuntil(sep)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/streams.py", line 646, in readuntil
+    raise exceptions.LimitOverrunError(
+asyncio.exceptions.LimitOverrunError: Separator is not found, and chunk exceed the limit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/services/stream_engine.py", line 238, in _pipe_stderr
+    async for raw in self.process.stderr:
+  File "/usr/local/lib/python3.12/asyncio/streams.py", line 767, in __anext__
+    val = await self.readline()
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/streams.py", line 577, in readline
+    raise ValueError(e.args[0])
+ValueError: Separator is not found, and chunk exceed the limit

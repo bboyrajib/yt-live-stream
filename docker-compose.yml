@@ -1,0 +1,57 @@
+version: "3.9"
+
+services:
+  frontend:
+    build:
+      context: ./yt-live-streamlit
+      dockerfile: Dockerfile
+    container_name: yt-frontend
+    restart: unless-stopped
+    environment:
+      - BACKEND_URL=http://backend:8000
+    expose:
+      - "8501"
+    ports:
+      - "8501:8501"   # remove in production — nginx handles routing
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  # ── Uncomment for production ────────────────────────────────────────────────
+  # nginx:
+  #   image: nginx:alpine
+  #   container_name: yt-nginx
+  #   restart: unless-stopped
+  #   ports:
+  #     - "80:80"
+  #     - "443:443"
+  #   volumes:
+  #     - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+  #     - ./nginx/certs:/etc/nginx/certs:ro
+  #     - ./data/overlay:/var/www/overlay:ro
+  #   depends_on:
+  #     - backend
+  #     - frontend
+
+  backend:
+    build:
+      context: ./yt-live-backend
+      dockerfile: Dockerfile
+    container_name: yt-backend
+    restart: unless-stopped
+    env_file: ./yt-live-backend/.env
+    volumes:
+      - ./data/music:/data/music          # Drop your .mp3 files here
+      - ./data/overlay:/data/overlay       # now_playing.txt written here
+      - ./data/app.db:/data/app.db         # SQLite persistence
+      - ./logs:/app/logs
+    ports:
+      - "8000:8000"                        # Remove in production (nginx handles it)
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+

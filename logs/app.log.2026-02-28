@@ -1,0 +1,73 @@
+2026-02-28 16:57:02 | INFO     | app.main | ✅  YT Live backend started.
+2026-02-28 17:00:52 | WARNING  | passlib.handlers.bcrypt | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-02-28 17:00:54 | WARNING  | passlib.handlers.bcrypt | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-02-28 17:04:00 | INFO     | app.main | 🛑  Shutting down — stopping stream engine.
+2026-02-28 17:04:00 | INFO     | app.services.stream_engine | Stream stop requested.
+2026-02-28 17:04:36 | INFO     | app.main | ✅  YT Live backend started.
+2026-02-28 17:07:47 | INFO     | app.services.stream_engine | Stream start requested.
+2026-02-28 17:07:47 | WARNING  | app.services.playlist_engine | No active tracks in database.
+2026-02-28 17:07:47 | ERROR    | app.services.stream_engine | No tracks available — stream cannot start.
+2026-02-28 17:12:11 | INFO     | app.main | 🛑  Shutting down — stopping stream engine.
+2026-02-28 17:12:11 | INFO     | app.services.stream_engine | Stream stop requested.
+2026-02-28 17:12:17 | INFO     | app.main | ✅  YT Live backend started.
+2026-02-28 17:15:23 | INFO     | app.main | 🛑  Shutting down — stopping stream engine.
+2026-02-28 17:15:23 | INFO     | app.services.stream_engine | Stream stop requested.
+2026-02-28 17:15:41 | INFO     | app.main | ✅  YT Live backend started.
+2026-02-28 17:17:33 | INFO     | app.routers.playlist | Uploaded track: /data/music/good-night-lofi-cozy-chill-music-160166.mp3
+2026-02-28 17:17:53 | INFO     | app.services.stream_engine | Stream start requested.
+2026-02-28 17:17:53 | INFO     | app.services.playlist_engine | Next track: 'lofi-goodnight-chill' (mood=chill)
+2026-02-28 17:17:53 | INFO     | app.services.stream_engine | Launching FFmpeg for: 'lofi-goodnight-chill'
+2026-02-28 17:23:19 | INFO     | app.main | 🛑  Shutting down — stopping stream engine.
+2026-02-28 17:23:19 | INFO     | app.services.stream_engine | Stream stop requested.
+2026-02-28 17:23:39 | INFO     | app.main | ✅  YT Live backend started.
+2026-02-28 17:24:58 | INFO     | app.services.stream_engine | Stream restart requested.
+2026-02-28 17:24:58 | INFO     | app.services.stream_engine | Stream stop requested.
+2026-02-28 17:25:00 | INFO     | app.services.stream_engine | Stream start requested.
+2026-02-28 17:25:00 | INFO     | app.services.playlist_engine | Next track: 'lofi-goodnight-chill' (mood=chill, library=1, eligible=1)
+2026-02-28 17:25:00 | INFO     | app.services.stream_engine | Launching FFmpeg for: 'lofi-goodnight-chill'
+2026-02-28 17:25:45 | INFO     | app.services.stream_engine | Stream stop requested.
+2026-02-28 17:26:07 | INFO     | app.services.stream_engine | Stream start requested.
+2026-02-28 17:26:07 | INFO     | app.services.playlist_engine | Next track: 'lofi-goodnight-chill' (mood=chill, library=1, eligible=1)
+2026-02-28 17:26:07 | INFO     | app.services.stream_engine | Launching FFmpeg for: 'lofi-goodnight-chill'
+2026-02-28 17:29:05 | INFO     | app.services.stream_engine | Stream stop requested.
+2026-02-28 17:29:30 | INFO     | app.services.stream_engine | Stream restart requested.
+2026-02-28 17:29:30 | INFO     | app.services.stream_engine | Stream stop requested.
+2026-02-28 17:29:32 | INFO     | app.services.stream_engine | Stream start requested.
+2026-02-28 17:29:32 | INFO     | app.services.playlist_engine | Next track: 'lofi-goodnight-chill' (mood=chill, library=1, eligible=1)
+2026-02-28 17:29:32 | INFO     | app.services.stream_engine | Launching FFmpeg for: 'lofi-goodnight-chill'
+2026-02-28 17:33:34 | INFO     | app.services.playlist_engine | Force-queued: 'lofi-goodnight-chill'
+2026-02-28 17:34:59 | INFO     | app.services.stream_engine | Stream stop requested.
+2026-02-28 17:35:26 | INFO     | app.main | 🛑  Shutting down — stopping stream engine.
+2026-02-28 17:35:26 | INFO     | app.services.stream_engine | Stream stop requested.
+2026-02-28 17:35:37 | INFO     | app.main | ✅  YT Live backend started.
+2026-02-28 17:36:27 | INFO     | app.services.stream_engine | Stream start requested.
+2026-02-28 17:36:27 | INFO     | app.services.playlist_engine | Next track: 'lofi-goodnight-chill' (mood=chill, library=1, eligible=1)
+2026-02-28 17:36:27 | INFO     | app.services.stream_engine | Launching FFmpeg for: 'lofi-goodnight-chill'
+2026-02-28 17:36:54 | INFO     | app.services.playlist_engine | Active mood set to: None
+2026-02-28 17:40:47 | INFO     | app.services.stream_engine | Stream restart requested.
+2026-02-28 17:40:47 | INFO     | app.services.stream_engine | Stream stop requested.
+2026-02-28 17:40:50 | INFO     | app.services.stream_engine | Stream start requested.
+2026-02-28 17:40:50 | INFO     | app.services.playlist_engine | Next track: 'lofi-goodnight-chill' (mood=chill, library=1, eligible=1)
+2026-02-28 17:40:50 | INFO     | app.services.stream_engine | Launching FFmpeg for: 'lofi-goodnight-chill'
+2026-02-28 17:41:17 | INFO     | app.routers.playlist | Uploaded track: /data/music/Saiyaara - Title Song  Faheem Abdullah  Original Karaoke With Lyrics...wav
+2026-02-28 17:41:23 | INFO     | app.services.playlist_engine | Active mood set to: None
+2026-02-28 17:41:53 | INFO     | app.services.stream_engine | Stream stop requested.
+2026-02-28 17:42:04 | INFO     | app.services.stream_engine | Stream start requested.
+2026-02-28 17:42:04 | INFO     | app.services.playlist_engine | Next track: 'test' (mood=upbeat, library=2, eligible=1)
+2026-02-28 17:42:04 | INFO     | app.services.stream_engine | Launching FFmpeg for: 'test'
+2026-02-28 17:49:30 | INFO     | app.services.playlist_engine | Active mood set to: None
+2026-02-28 17:49:35 | INFO     | app.services.stream_engine | Stream restart requested.
+2026-02-28 17:49:35 | INFO     | app.services.stream_engine | Stream stop requested.
+2026-02-28 17:49:38 | INFO     | app.services.stream_engine | Stream start requested.
+2026-02-28 17:49:38 | INFO     | app.services.playlist_engine | Next track: 'lofi-goodnight-chill' (mood=chill, library=2, eligible=1)
+2026-02-28 17:49:38 | INFO     | app.services.stream_engine | Launching FFmpeg for: 'lofi-goodnight-chill'
